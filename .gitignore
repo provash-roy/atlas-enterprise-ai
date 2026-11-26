@@ -1,0 +1,85 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+*.egg-info/
+.installed.cfg
+*.egg
+build/
+dist/
+
+# Package managers and dependency artifacts
+.uv/
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/
+.pnp.*
+
+# Frontend build output
+.next/
+.nuxt/
+.svelte-kit/
+.vite/
+out/
+coverage/
+*.tsbuildinfo
+
+# Logs and runtime files
+*.log
+logs/
+*.pid
+*.seed
+*.pid.lock
+.cache/
+.tmp/
+tmp/
+
+# Databases and local data
+*.sqlite
+*.sqlite3
+*.db
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS and archive files
+Desktop.ini
+*.lnk
+*.cab
+*.msi
+*.msix
+*.iso
+*.tar
+*.tar.gz
+*.zip
+
