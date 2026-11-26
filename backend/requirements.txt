@@ -1,0 +1,50 @@
+# FastAPI & Server
+fastapi[standard]
+uvicorn[standard]
+python-multipart
+
+
+# Database & ORM
+sqlalchemy[asyncio]
+asyncpg
+alembic
+
+
+# Validation & Configuration
+pydantic
+pydantic-settings
+email-validator
+
+
+# Authentication & Security
+python-jose[cryptography]
+pwdlib[argon2]
+
+
+# LangChain & LangGraph
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langgraph
+langchain-groq
+langchain-google-genai
+langchain-pinecone
+
+
+# Vector Database
+pinecone
+
+# AWS S3
+boto3
+
+# Document Processing
+pypdf
+docx2txt
+
+# Utilities
+httpx
+tenacity
+structlog
+
+
