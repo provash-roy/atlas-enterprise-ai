@@ -27,7 +27,8 @@ class User(UUIDMixin, TimestampMixin, Base):
     )
 
     role: Mapped[UserRole] = mapped_column(
-        Enum(UserRole), default=UserRole.USER
+        Enum(UserRole, values_callable=lambda roles: [role.value for role in roles]),
+        default=UserRole.USER,
     )
 
     is_active: Mapped[bool] = mapped_column(
